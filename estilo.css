@@ -1,0 +1,89 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: auto;
+}
+#divpai
+{
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    margin-bottom: 5%;
+}
+#d1-1
+{
+    background-color: black;
+    width: 80%;
+    padding: 5%;
+}
+#d1-2
+{
+    background-color: blue;
+    width: 20%;
+}
+#divpai2
+{
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+#d2-1
+{
+    width: 50%;
+    background-color: rgb(224, 0, 0);
+}
+#d2-2
+{
+    background-color: blueviolet;
+    padding: 20%;
+    width: 80%;
+}
+#blz
+{
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+    align-items: center;
+    gap: 20%;
+    width: 100;
+    margin-bottom: 10%;
+}
+.proporcao
+{
+    padding: 29%;
+}
+.proporcao2
+{
+    width: 80%;
+    padding: 30%;
+}
+#a
+{
+    margin-left: 8px;
+    background-color: brown;
+}
+#a2
+{
+    background-color: aqua;
+}
+#a3
+{
+    background-color: chartreuse;
+}
+#filho3
+{
+    background-color: rgb(56, 0, 0);
+    padding: 5%;
+    width: 100%;
+    margin-top: 5%;
+}
+#divpai3
+{
+    display: flex;
+    justify-content: center;
+}
